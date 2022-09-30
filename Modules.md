@@ -12,13 +12,13 @@
 # Modules actifs
 
 ## Planning
-"Planning" est le module le plus utilisé de Sigma. Il permet d'accéder aux emplois du temps disponibles sur l'API de l'ISEN.
+**"Planning" est le module le plus utilisé de Sigma.** Il permet d'accéder aux emplois du temps disponibles sur l'API de l'ISEN.
 
 ### Commandes
-La commande /planning possède un ensemble de sous-commandes.
+La commande **/planning** possède un ensemble de sous-commandes.
 
 #### /planning date
-Affiche les évènements pour une date donnée.
+*Affiche les évènements pour une date donnée.*
 
 | **Argument** | **Description** |
 |---|---|
@@ -28,7 +28,7 @@ Affiche les évènements pour une date donnée.
 ---
 
 #### /planning week
-Affiche les évènements de la semaine donnée.
+*Affiche les évènements de la semaine donnée.*
 
 | **Argument** | **Description** |
 |---|---|
@@ -38,7 +38,7 @@ Affiche les évènements de la semaine donnée.
 ---
 
 #### /planning next
-Affiche le prochain évènement à venir.
+*Affiche le prochain évènement à venir.*
 
 | **Argument** | **Description** |
 |---|---|
@@ -66,9 +66,81 @@ Vous pouvez également préciser un utilisateur ou un planning source :
 - "Cours de Bastient le 19/03"
 
 #### Planning de la semaine
-Pour obtenir le planning de la semaine, on peut utiliser l'ensemble des arguments de la requête de journée et précisant simplement semaine :
+Pour obtenir le planning de la semaine, on peut utiliser l'ensemble des arguments de la requête de journée et précisant simplement "semaine" :
 - "Planning de la semaine"
 - "Planning de la semaine prochaine"
 - "Cours de la semaine prochaine de Bastient"
 - "Planning de la semaine du 19/03"
 
+#### Prochain cours et recherche
+Vous pouvez récupérer le prochain cours d'un EDT :
+- "Prochain cours"
+- "Prochain cours de Bastient"
+
+En précisant votre recherche, vous pouvez trouver l'événement le plus proche correspondant à votre recherche.
+*L'algorithme de recherche sélectionne le résultat en prenant en compte la proximité temporelle de l'évènement et la similarité de son intitulé aux termes de la recherche. Certains raccourcis et abréviations sont supportés.*
+- "Prochain cours d'électronique"
+- "Prochain cours d'elec"
+- "Prochain cours de SHES de Bastient"
+
+***Si vous précisez une date avec une recherche, la date sera ignorée.***
+
+## Associations
+**Le module associatif permet une gestion automatique des rôles et des permissions liés aux différentes associations et à leurs salons respectifs**, spécifiques aux responsables ou non, tout ceci via l’intermédiaire de commandes avec Sigma.
+
+### Commandes
+La commande **/planning** possède un ensemble de sous-commandes.
+
+#### /asso list 
+*Affiche la liste des associations supportées.*
+
+---
+
+#### /asso join 
+*Permet d'envoyer une [requête de validation](#validation) aux responsables d'une association pour en être reconnu comme membre.*
+
+| **Argument** | **Description** |
+|---|---|
+| association | le nom de l'association |
+
+---
+
+#### /asso leave 
+*Permet de quitter une association dont l'utilisateur est membre.*
+| **Argument** | **Description** |
+|---|---|
+| association | le nom de l'association |
+
+---
+
+#### /asso setrole
+*Permet de modifier le "grade/role" d'un membre de l'association.*
+> ***Cette commande ne peut être exécutée que par un responsable d’une association ou un modérateur.***
+
+| **Argument** | **Description** |
+|---|---|
+| membre | le membre de l'association à mettre à jour |
+| association | le nom de l'association |
+| role | nouveau grade parmis les [grades supportés](#grades-supportés) |
+
+
+##### grades supportés
+*Liste des grades supportés au sein des associations*
+- Président 
+- Vice-Président
+- Trésorier
+- Responsable
+- Membre
+
+---
+
+#### /asso kick
+*Permet de congédier un membre de l'association.*
+> ***Cette commande ne peut être exécutée que par un responsable d’une association ou un modérateur.***
+
+| **Argument** | **Description** |
+|---|---|
+| membre | le membre de l'association à congédier |
+| association | le nom de l'association |
+
+### Validation
