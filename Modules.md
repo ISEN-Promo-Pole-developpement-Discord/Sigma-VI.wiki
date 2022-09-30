@@ -155,4 +155,4 @@ Le salon responsable détecté dans la catégorie d'une association correspond a
 ![image](https://user-images.githubusercontent.com/31037693/193272156-ab4a4a86-ac7c-46d1-8b16-6a65caf43349.png)
 - "Accepter" -> L'utilisateur sera automatiquement ajouté à l'association en temps que membre par défaut. Pour changer son grade, utilisez [/asso setrole](#asso-setrole).
 - "Refuser" -> L'utilisateur sera refusé et la demande bloquée. Il n'y a pas de limite de demandes *(signalez à un modérateur les comportements abusifs)*.
-Dans les deux cas, l'utilisateur sera notifié de votre décision.
+> Dans les deux cas, l'utilisateur sera notifié de votre décision.
