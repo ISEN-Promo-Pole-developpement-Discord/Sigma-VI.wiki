@@ -144,3 +144,15 @@ La commande **/planning** possède un ensemble de sous-commandes.
 | association | le nom de l'association |
 
 ### Validation
+Lors de la [demande d'un utilisateur pour rejoindre une association](#asso-join), un message est envoyé dans le [salon responsable](#salon-responsable) de la catégorie de l'association détecté par Sigma.
+
+#### Salon responsable
+Le salon responsable détecté dans la catégorie d'une association correspond au premier salon contenant les mots clés ***"respo"*** ou ***"bureau"***.
+*Sont donc valides "🔒responsables", "💬│responsables", "🔒bureau-studio", "RESPOS"...*
+
+#### Requête de validation
+> Après l'envoie d'une demande, les responsables recevrons dans leur salon une demande sous forme d'emmbed.
+![image](https://user-images.githubusercontent.com/31037693/193272156-ab4a4a86-ac7c-46d1-8b16-6a65caf43349.png)
+- "Accepter" -> L'utilisateur sera automatiquement ajouté à l'association en temps que membre par défaut. Pour changer son grade, utilisez [/asso setrole](#asso-setrole).
+- "Refuser" -> L'utilisateur sera refusé et la demande bloquée. Il n'y a pas de limite de demandes *(signalez à un modérateur les comportements abusifs)*.
+Dans les deux cas, l'utilisateur sera notifié de votre décision.
