@@ -4,16 +4,22 @@
 *Sigma supporte des "modules", des supports modulaires permettant d'accéder à des APIs, des informations ou autres informations à l'aide de commandes discord ou de requêtes en langage naturel type *"@Sigma, donne-moi mon planning de la semaine"*.*
 *Pour en savoir plus sur les [slash commandes discord 🔗](https://support.discord.com/hc/fr/articles/1500000368501-Slash-Commands-FAQ)*
 
-1. **[Utilisation en langage naturel](#utilisation-en-language-naturel)**
-- [Lancer une requête](#Topic-Title)
-- [Modifier une requête](#Topic-Title)
-- [Mentions et réponses](#Topic-Title)
+1. **[Utilisation en langage naturel](#utilisation-en-langage-naturel)**
+- [Lancer une requête](#lancer-une-requête)
+- [Modifier une requête](#modifier-une-requête)
 
 2. **[Modules actifs](#Modules-actifs)**
 - [Planning](#Planning)
 - [Associations](#Associations)
 
 # Utilisation en langage naturel
+
+## Lancer une requête
+### Message privé
+### Mention
+### Réponse
+
+## Modifier une requête
 
 # Modules actifs
 
