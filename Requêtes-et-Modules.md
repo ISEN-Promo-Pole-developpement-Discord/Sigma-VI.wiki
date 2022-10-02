@@ -1,6 +1,10 @@
 
 # Table Des matières
-1. **[Utilisation en langage naturel](#Topic-Title)**
+
+*Sigma supporte des "modules", des supports modulaires permettant d'accéder à des APIs, des informations ou autres informations à l'aide de commandes discord ou de requêtes en langage naturel type *"@Sigma, donne-moi mon planning de la semaine"*.*
+*Pour en savoir plus sur les [slash commandes discord 🔗](https://support.discord.com/hc/fr/articles/1500000368501-Slash-Commands-FAQ)*
+
+1. **[Utilisation en langage naturel](#utilisation-en-language-naturel)**
 - [Lancer une requête](#Topic-Title)
 - [Modifier une requête](#Topic-Title)
 - [Mentions et réponses](#Topic-Title)
@@ -9,7 +13,11 @@
 - [Planning](#Planning)
 - [Associations](#Associations)
 
+# Utilisation en langage naturel
+
 # Modules actifs
+
+[Planning](#Planning) / [Associations](#Associations)
 
 ## Planning
 **"Planning" est le module le plus utilisé de Sigma.** Il permet d'accéder aux emplois du temps disponibles sur l'API de l'ISEN.
