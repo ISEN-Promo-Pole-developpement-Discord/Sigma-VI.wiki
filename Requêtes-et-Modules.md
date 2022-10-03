@@ -2,7 +2,7 @@
 # Table Des matières
 
 *Sigma supporte des "modules", des supports modulaires permettant d'accéder à des APIs, des informations ou autres informations à l'aide de commandes discord ou de requêtes en langage naturel type *"@Sigma, donne-moi mon planning de la semaine"*.*
-*Pour en savoir plus sur les [slash commandes discord 🔗](https://support.discord.com/hc/fr/articles/1500000368501-Slash-Commands-FAQ)*
+*Pour en savoir plus sur les [slash commands discord 🔗](https://support.discord.com/hc/fr/articles/1500000368501-Slash-Commands-FAQ)*
 
 1. **[Utilisation en langage naturel](#utilisation-en-langage-naturel)**
 - [Lancer une requête](#lancer-une-requête)
