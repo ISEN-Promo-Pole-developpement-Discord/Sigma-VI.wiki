@@ -132,7 +132,7 @@ En précisant votre recherche, vous pouvez trouver l'événement le plus proche 
 **Le module associatif permet une gestion automatique des rôles et des permissions liés aux différentes associations et à leurs salons respectifs**, spécifiques aux responsables ou non, tout ceci via l’intermédiaire de commandes avec Sigma.
 
 ### Commandes
-La commande **/planning** possède un ensemble de sous-commandes.
+La commande **/asso** possède un ensemble de sous-commandes.
 
 #### /asso list 
 *Affiche la liste des associations supportées.*
