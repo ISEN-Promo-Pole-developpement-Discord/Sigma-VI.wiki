@@ -15,11 +15,40 @@
 # Utilisation en langage naturel
 
 ## Lancer une requête
+
 ### Message privé
+
+Le système de requêtes en langage naturel de Sigma fonctionne parfaitement en message privé.
+On notera que les commandes n'y sont pas active.
+
+On pourra simplement envoyer "donne-moi le planning de la semaine", et Sigma prendra en compte la requête.
+
 ### Mention
+
+#### "@Sigma"
+
+Mentionner sigma dans un message lui fera traité celui-ci comme une requête.
+*Exemple : "@sigma planning"*
+
+#### "Sigma,"
+
+Afin de ne pas confondre les adresses directes et les discussion à propos de Sigma, celui-ci ne prend en compte qu'un nombre limité de mentions en langage naturel.
+Sont notamment supportés :
+- "Sigma ! Donne-moi mon edt."
+- "Sigma, quel temps fait-il ?"
+- "Sigma ? Ping"
+
+> *Certains modules cités ne sont pas encore fonctionnels."*
+
 ### Réponse
 
+En répondant à un message en mentionnant "@Sigma", celui-ci traitera le message cité comme une requête.
+
 ## Modifier une requête
+
+Vous avez fait une faute de frappe, ou oublié de mentionner Sigma ?
+Plutôt que de réécrire votre requête, modifiez votre message (raccourcis flèche du haut sur ordinateur).
+Dès que vous validerez votre modification, Sigma supprimera sa réponse et vous en renverra une nouvelle à jour.
 
 # Modules actifs
 
