@@ -27,7 +27,7 @@ On pourra simplement envoyer "donne-moi le planning de la semaine", et Sigma pre
 
 #### "@Sigma"
 
-Mentionner sigma dans un message lui fera traité celui-ci comme une requête.
+Mentionner sigma dans un message lui fera traiter celui-ci comme une requête.
 *Exemple : "@sigma planning"*
 
 #### "Sigma,"
@@ -157,14 +157,14 @@ La commande **/asso** possède un ensemble de sous-commandes.
 ---
 
 #### /asso setrole
-*Permet de modifier le "grade/role" d'un membre de l'association.*
+*Permet de modifier le "grade/rôle" d'un membre de l'association.*
 > ***Cette commande ne peut être exécutée que par un responsable d’une association ou un modérateur.***
 
 | **Argument** | **Description** |
 |---|---|
 | membre | le membre de l'association à mettre à jour |
 | association | le nom de l'association |
-| role | nouveau grade parmis les [grades supportés](#grades-supportés) |
+| rôle | nouveau grade parmi les [grades supportés](#grades-supportés) |
 
 
 ##### grades supportés
@@ -190,7 +190,7 @@ La commande **/asso** possède un ensemble de sous-commandes.
 Lors de la [demande d'un utilisateur pour rejoindre une association](#asso-join), un message est envoyé dans le [salon responsable](#salon-responsable) de la catégorie de l'association détectée par Sigma.
 
 #### Salon responsable
-Le salon responsable détecté dans la catégorie d'une association correspond au premier salon contenant les mots clés ***"respo"*** ou ***"bureau"***.
+Le salon responsable détecté dans la catégorie d'une association correspond au premier salon contenant les mots-clés ***"respo"*** ou ***"bureau"***.
 *Sont donc valides "🔒responsables", "💬│responsables", "🔒bureau-studio", "RESPOS"...*
 
 #### Requête de validation
